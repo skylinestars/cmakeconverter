@@ -1,0 +1,16 @@
+*.pyc
+
+# IDE
+*.swp
+.idea/
+.github/
+.git/
+cmake_converter.egg-info/
+venv/
+
+# Build
+build/
+
+
+
+

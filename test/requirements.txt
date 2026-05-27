@@ -1,0 +1,10 @@
+# Python requirements for unit tests
+unittest2
+pytest
+pytest-cov
+coverage
+coveralls
+pycodestyle
+pep257
+future
+pylint
